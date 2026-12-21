@@ -1,0 +1,10 @@
+Comment,Designator,Footprint,JLCPCB Part #
+10nF Ceramic Disc Capacitor,C1,C_Disc_D3.0mm_W1.6mm_P2.00mm,C111011
+10uF Electrolytic Capacitor,C2,CP_Radial_D10.0mm_P5.00mm,C134795
+5mm Red/Green LED,"D1,D2,D3,D4,D5,D6,D7,D8,D9,D10",LED_D5.0mm_P2.54mm,C72043
+1x02 Pin Header 2.54mm,J1,PinHeader_1x02_P2.54mm_Vertical,C124375
+1k Ohm 1/4W Resistor,R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C62141
+330 Ohm 1/4W Resistor,R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C62135
+100k Trimpot,RV1,Potentiometer_Trimmer_P2.54mm,C118987
+CD4017BE Decade Counter,U1,DIP-16_W7.62mm,C26586
+NE555P Timer IC,U2,DIP-8_W7.62mm,C46749
